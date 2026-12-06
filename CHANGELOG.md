@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.1](https://github.com/niart120/ace8-weapon-chart/compare/v1.3.0...v1.3.1) (2026-12-06)
+
+
+### Miscellaneous Chores
+
+* **deps:** pnpmを12.26.0に更新 ([05c8ee5](https://github.com/niart120/ace8-weapon-chart/commit/05c8ee54ffc876c90c18e0fb237297f279511ff4))
+* **deps:** pnpmを12.26.0に更新 ([02c5c0f](https://github.com/niart120/ace8-weapon-chart/commit/02c5c0f2c3eef8d04c4640c16683b9d8b92f508c))
+
 ## [1.3.0](https://github.com/niart120/ace8-weapon-chart/compare/v1.2.1...v1.3.0) (2026-11-08)
 
 
