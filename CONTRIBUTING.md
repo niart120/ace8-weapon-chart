@@ -4,7 +4,7 @@
 
 ## 開発・起動
 
-Node.js 24以上、pnpm 12.4.1を使用します。生成処理と生成の固定テストにはPython 3.10以上も必要です。
+Node.js 24以上、pnpm 12.26.0を使用します。生成処理と生成の固定テストにはPython 3.10以上も必要です。
 
 ```powershell
 pnpm install
